@@ -27,7 +27,7 @@ import {useState} from 'react';
                      {open && (
                         <ul className='dropdown-Menu'>
                             <li onClick={()=> setActivepage('Classes')}><a href='#'>Classes</a></li>
-                            <li className='dropdown-item'><a href="#">Teachers</a></li>
+                            <li onClick={()=> setActivepage('Teachers')}><a href="#">Teachers</a></li>
                             <li className='dropdown-item'><a href="#">Schedule</a></li>
                         </ul>
                      )}

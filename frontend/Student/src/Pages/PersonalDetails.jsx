@@ -72,6 +72,8 @@ function PersonalDetails ()  {
     return (
         <div className="personal-details">
 
+        {/* Add here seacher bar for searching students  */}
+
             <div className="details-header">
                 <h2>Personal Details</h2>
 

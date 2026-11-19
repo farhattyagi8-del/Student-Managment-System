@@ -2,7 +2,9 @@ import Navbar from './Components/Navbar';
 import Footer from './Components/Footer'; 
 import PersonalDetails from './Pages/PersonalDetails';
 import Classes from './Pages/classes';
+import Teachers from  './Pages/Teachers';
 import './App.css';
+import './Pages/Teacher.css' 
 import { useState } from 'react';
 
 
@@ -35,7 +37,10 @@ function  App  () {
        {activepage === 'Classes' && (
         <Classes/>
        )}
-       {/* <Navbar setactivepage ={setactivepage}></Navbar> */}
+
+       {activepage === 'Teachers' && (
+        <Teachers/>
+       )}
         
        </div>
 
