@@ -37,6 +37,102 @@
 
 
 
+/* Main Teacher Container */
+.teacher-container {
+    padding: 25px;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+.teacher-container h1 {
+    color: #263238;
+    margin-bottom: 20px;
+}
+
+/* Add Teacher Button */
+.add-teacher-btn {
+    background: #2563eb;
+    color: white;
+    padding: 11px 22px;
+    border: none;
+    border-radius: 7px;
+    cursor: pointer;
+    font-size: 15px;
+    transition: 0.3s;
+}
+
+.add-teacher-btn:hover {
+    background: #1d4ed8;
+}
+
+/* Teacher Form */
+.teacher-form {
+    max-width: 500px;
+    margin: 25px auto;
+    padding: 25px;
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0 4px 18px rgba(0, 0, 0, 0.08);
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+/* Input Fields */
+.teacher-form input {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #d1d5db;
+    border-radius: 7px;
+    font-size: 15px;
+    box-sizing: border-box;
+    outline: none;
+}
+
+.teacher-form input:focus {
+    border-color: #2563eb;
+    box-shadow: 0 0 5px rgba(37, 99, 235, 0.15);
+}
+
+/* Submit Button */
+.submit-btn {
+    background: #16a34a;
+    color: white;
+    padding: 12px;
+    border: none;
+    border-radius: 7px;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+.submit-btn:hover {
+    background: #15803d;
+}
+
+/* Mobile Responsive */
+@media (max-width: 600px) {
+    .teacher-container {
+        padding: 15px;
+    }
+
+    .teacher-form {
+        width: 100%;
+        padding: 18px;
+    }
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
